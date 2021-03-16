@@ -70,4 +70,4 @@ docker run -u $(id -u) -v $(pwd):/busco_wd ezlabgva/busco:v5.0.0_cv1
   - TransposonPSI
   - RepBase: https://www.girinst.org/server/RepBase/protected/repeatmaskerlibraries/RepBaseRepeatMaskerEdition-20181026.tar.gz
     - You will need an academic license for this
-  - Companion
+  - [Companion](http://companion.gla.ac.uk/)
