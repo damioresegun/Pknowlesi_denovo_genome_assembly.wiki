@@ -9,3 +9,5 @@ Please be aware that the first portion of this script is tuned for barcoded ONT 
 
 ## Data Access
 The completed genomes generated from this pipeline was uploaded to ... with accession code...
+
+## How to Cite
