@@ -7,10 +7,7 @@ I'm hoping that this has been fairly prepped in a fairly straight-forward manner
 However, if you want to tweak the script, the vast majority is written in Bash with some secondary scripts in python.
 Please be aware that the first portion of this script is tuned for barcoded ONT sequencing reads however, it is possible to use non-barcoded ONT sequenced read. 
 ## Table of Contents
-  * [Overview](#Overview)
-  * [How to Cite](#How-to-Cite)
-  * [Data Access](#Data-Access)
-  * [Installation](#Installation)
+  * [Installation](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Installation)
     + [Processing](#Processing)
     + [Conda](#Conda)
     + [Other tools not on Conda](#Other-tools-not-on-Conda)
