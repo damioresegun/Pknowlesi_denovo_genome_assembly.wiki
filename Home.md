@@ -11,3 +11,12 @@ Please be aware that the first portion of this script is tuned for barcoded ONT 
 The completed genomes generated from this pipeline was uploaded to ... with accession code...
 
 ## How to Cite
+
+## Acknowledgements
+- Dr Peter Thorpe helped in various parts of the pipeline development; in particular the repeatmasking process; providing scripts to start off with and adapt
+- Amir Szitenberg for his repeatmasking cookbook which is the backbone for the in-depth repeatmasking process utilised in this pipeline
+- Dr Janet Cox-Singh helped in guiding the biological necessities required for this pipeline
+## Contact
+- Email: dro@st-andrews.ac.uk
+- Alternative Email: damioresegun@gmail.com
+- Twitter: @dami_oresegun
