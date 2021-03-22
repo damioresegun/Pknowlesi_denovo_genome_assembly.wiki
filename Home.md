@@ -8,7 +8,7 @@ However, if you want to tweak the script, the vast majority is written in Bash w
 Please be aware that the first portion of this script is tuned for barcoded ONT sequencing reads however, it is possible to use non-barcoded ONT sequenced read. 
 ## Table of Contents
   * [Installation](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Installation)
-    + [Processing](#Processing)
+    + [Processing](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Installation#processing)
     + [Conda](#Conda)
     + [Other tools not on Conda](#Other-tools-not-on-Conda)
   * [Script and Pipeline Preparation](#Script-and-Pipeline-Preparation)
