@@ -1,3 +1,3 @@
-1.[Home](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki)
+[**Home**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki)
 
-2.[Installation](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Installation)
+[**Installation**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Installation)
