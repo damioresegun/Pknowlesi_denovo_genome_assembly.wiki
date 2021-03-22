@@ -10,12 +10,18 @@
 
 ### [**Genome size estimation**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Genome-size-estimation)
 
-### [**De Novo Assembly**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/De-Novo-Assembly)
+### [**Decontamination**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Decontamination)
 
-### [**De Novo Assembly**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/De-Novo-Assembly)
+### [**Correction and Polishing**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Correction-and-Polishing)
 
-### [**De Novo Assembly**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/De-Novo-Assembly)
+### [**Optional: Apicoplast and Mitochondrial Separation**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/%5BOptional-but-recommended%5D:-Apicoplast-and-Mitochondrial-Separation)
 
-### [**De Novo Assembly**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/De-Novo-Assembly)
+### [**RepeatMasking**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/RepeatMasking)
 
-### [**De Novo Assembly**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/De-Novo-Assembly)
+### [**De-chimerisation**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/De-chimerisation)
+
+### [**Quality Assessment**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Quality-Assessment)
+
+### [**Ready for annotation**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/Ready-for-annotation)
+
+### [**FAQ**](https://github.com/damioresegun/Pknowlesi_denovo_genome_assembly/wiki/FAQ)
