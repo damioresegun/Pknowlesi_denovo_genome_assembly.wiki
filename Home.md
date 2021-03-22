@@ -6,9 +6,7 @@ User input is needed at various points to confirm which branch of the pipeline t
 I'm hoping that this has been fairly prepped in a fairly straight-forward manner that is somewhat approachable
 However, if you want to tweak the script, the vast majority is written in Bash with some secondary scripts in python.
 Please be aware that the first portion of this script is tuned for barcoded ONT sequencing reads however, it is possible to use non-barcoded ONT sequenced read. 
-<!-- toc -->
-
-- [P.knowlesi de novo genome assembly](#Pknowlesi-de-novo-genome-assembly)
+## Table of Contents
   * [Overview](#Overview)
   * [How to Cite](#How-to-Cite)
   * [Data Access](#Data-Access)
