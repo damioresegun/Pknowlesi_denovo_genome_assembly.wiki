@@ -1,5 +1,7 @@
 #### QUAST
 - Quast is carried out at several point of the pipeline after *de novo* assembly. 
+- Quast is only configured at the moment for the normal Quast pipeline. However, the script will soon be updated for Quast-LG.
+- Until this occurs, I would suggest manually carrying out Quast-LG yourself after completion
 - Quast is called from the `Quast.sh` script to assess the quality of the clean assembly, medake corrected, pilon polished and masked assemblies
 - Outputs are placed in the `Quast_Output` directory for each step assessed
 #### BUSCO
