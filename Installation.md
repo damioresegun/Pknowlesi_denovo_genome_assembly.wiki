@@ -4,8 +4,8 @@
 
 ### Conda
 - First and foremost, you will need conda in order to install the vast majority of tools used in this pipeline
-- The yaml files "Main_pipeline.yml", "Medaka_env.yml", "Blobtools_env.yml", "Quast_env.yml", "Pomoxis_env.yml" contain lists of tools and the versions which have been tested with this build of the pipeline.
-- Install with `conda env update -n test_env --file pipeline.yml`
+- The yaml files "Main_pipeline.yml", "Medaka_env.yml", "repeatmasking.yml" contain lists of tools and the versions which have been tested with this build of the pipeline.
+- Install with `conda env update -n test_env --file Main_pipeline.yml`
 - In some cases, the conda yaml installation may not work due to unsolvable conflicts. If this occurs, here are the tools and versions you can download from conda.
   - Note: I would suggest installing the tools in different environments as stated below in the order stated
   - Main pipeline environment
@@ -27,25 +27,13 @@
       | seqkit         | 0.15.0      |
       | bwa            | 0.7.17      |
       | dos2unix       | 7.4.1       | 
-  - Blobtools environment
-      | **Tools** | **Version** |
-      | --------- | ----------- |
-      | python    | 2.7         | 
-      | blobtools | 1.1.1       |
-      | minimap2  | 2.17        |
-      | samtools  | 1.11        |
+      | blobtools      | 1.1.1       |
+      | pomoxis        | 0.2.5       |
+      | quast          | 5.0.2       |
   - Medaka environment
       | **Tools** | **Version** |
       | --------- | ----------- |
-      | medaka    | 1.1.1       |
-  - Pomoxis environment
-      | **Tools** | **Version** |
-      | --------- | ----------- |
-      | pomoxis   | 0.2.5       |
-  - Quast environment
-      | **Tools** | **Version** |
-      | --------- | ----------- |
-      | quast     | 5.0.2       | 
+      | medaka    | 1.2.3       |
   - RepeatMasking environment
       | **Tools**     | **Version** |
       | ------------- | ----------- |
@@ -55,10 +43,10 @@
       | genometools   | 1.6.1       |
       | bedtools      | 2.30        |
       | transposonPSI | 1.0         |
-      | minimap2      | 2.17            |
+      | minimap2      | 2.17        |
 
 ### Other tools not on Conda
-- **Guppy**: Down and install the version which suits your preference from the Nanopore Community site. This pipeline has been tested with **version 4.0.15**
+- **Guppy**: Download and install the version which suits your preference from the Nanopore Community site. This pipeline has been tested with **version 4.0.15**
 - **Busco** docker image:
 ``` bash
 docker pull ezlabgva/busco:v5.0.0_cv1
